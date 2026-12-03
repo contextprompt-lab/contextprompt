@@ -60,6 +60,56 @@
   }
   </script>
 
+  <!-- JSON-LD: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is contextprompt better than Fireflies.ai for engineering teams?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For engineering teams, yes. Fireflies.ai is a strong general-purpose meeting tool with excellent CRM integrations, but it has no awareness of your codebase. contextprompt scans your connected repos and extracts structured coding tasks with real file paths and implementation steps — output that Fireflies.ai cannot produce."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does contextprompt integrate with Jira or GitHub like Fireflies?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "contextprompt has a GitHub issue analysis feature on its Pro plan, which analyzes GitHub issues alongside meeting context. It does not currently have a native Jira push integration. Fireflies.ai has Jira and many other integrations. The contextprompt workflow is typically: extract tasks from meeting → paste structured task into your AI coding assistant → implement and create the ticket manually or via your own tooling."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does contextprompt pricing compare to Fireflies.ai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "contextprompt Pro is $30/month per account, regardless of team size. Fireflies.ai Pro starts at $10/user/month billed annually. For a team of three engineers, Fireflies costs $30/month — the same as contextprompt. For a team of four or more, contextprompt is cheaper. For a solo developer, Fireflies Pro is cheaper at $10/month."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can contextprompt replace Fireflies.ai for an engineering team?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For engineering-specific workflows — sprint planning, standups, design reviews — contextprompt is a more purpose-built tool. If your team also runs sales calls or needs CRM sync, Fireflies covers those workflows better. Many teams use contextprompt for engineering meetings and a separate tool for sales calls."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What meeting platforms does contextprompt support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "contextprompt sends a Recall.ai bot to any meeting URL — Zoom, Google Meet, Microsoft Teams, and any other platform that supports bot participants. You paste the meeting link into the contextprompt dashboard and the bot joins automatically with no browser extension or desktop app required."
+        }
+      }
+    ]
+  }
+  </script>
+
   <style>
     /* ===== VS PAGE STYLES ===== */
     .vs-hero {
@@ -365,6 +415,45 @@
       transition: border-color 0.2s, color 0.2s;
     }
     .vs-also-link:hover { border-color: #3fb950; color: #3fb950; }
+    .vs-faq { padding: 4rem 0; border-top: 1px solid #21262d; }
+    .vs-faq h2 {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+      font-weight: 700;
+      color: #e6e6e6;
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+    .vs-faq-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      color: #999;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .faq-list { max-width: 740px; margin: 0 auto; }
+    .faq-item {
+      border: 1px solid #21262d;
+      border-radius: 10px;
+      margin-bottom: 0.75rem;
+      overflow: hidden;
+    }
+    .faq-q {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #e6e6e6;
+      padding: 1.25rem 1.5rem;
+      background: #111;
+    }
+    .faq-a {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: #999;
+      padding: 0 1.5rem 1.25rem;
+      background: #0d1117;
+      line-height: 1.7;
+    }
   </style>
 </head>
 <body>
@@ -576,6 +665,36 @@
             <li>Your team is mostly non-technical</li>
             <li>You need Slack/Notion/Zapier automations on every meeting</li>
           </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FAQ ====== -->
+  <section class="vs-faq">
+    <div class="container">
+      <h2>Common questions</h2>
+      <p class="vs-faq-sub">What engineering teams ask when comparing Fireflies.ai and contextprompt.</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q">Is contextprompt better than Fireflies.ai for engineering teams?</div>
+          <div class="faq-a">For engineering teams, yes. Fireflies.ai is a strong general-purpose meeting tool with excellent CRM integrations, but it has no awareness of your codebase. contextprompt scans your connected repos and extracts structured coding tasks with real file paths and implementation steps — output that Fireflies.ai cannot produce.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Does contextprompt integrate with Jira or GitHub like Fireflies?</div>
+          <div class="faq-a">contextprompt has a GitHub issue analysis feature on its Pro plan. It does not currently have native Jira push integration. Fireflies.ai has Jira and many other integrations. The typical contextprompt workflow is: extract tasks from meeting → paste structured task into your AI coding assistant → implement and create the ticket via your own tooling.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How does contextprompt pricing compare to Fireflies.ai?</div>
+          <div class="faq-a">contextprompt Pro is $30/month per account, regardless of team size. Fireflies.ai Pro starts at $10/user/month (annual). For a team of three, costs are equal. For four or more engineers, contextprompt is cheaper. For a solo developer, Fireflies Pro ($10/mo) is cheaper than contextprompt Pro ($30/mo).</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Can contextprompt replace Fireflies.ai for an engineering team?</div>
+          <div class="faq-a">For engineering-specific workflows — sprint planning, standups, design reviews — contextprompt is a more purpose-built tool. If your team also runs sales calls or needs CRM sync, Fireflies covers those workflows better. Many teams use contextprompt for engineering meetings and a separate tool for sales calls.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">What meeting platforms does contextprompt support?</div>
+          <div class="faq-a">contextprompt sends a Recall.ai bot to any meeting URL — Zoom, Google Meet, Microsoft Teams, and any other platform that supports bot participants. You paste the meeting link into the contextprompt dashboard and the bot joins automatically, no browser extension or desktop app required.</div>
         </div>
       </div>
     </div>

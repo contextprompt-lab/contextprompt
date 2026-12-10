@@ -1,12 +1,12 @@
-# Search Console Report — 2026-12-09
+# Search Console Report — 2026-12-10
 
-**Period:** 2026-11-08 to 2026-12-06
+**Period:** 2026-11-09 to 2026-12-07
 
 ## Summary
 - Total clicks: 0
-- Total impressions: 71
+- Total impressions: 66
 - Average CTR: 0.0%
-- Average position: 15.9
+- Average position: 12.4
 
 ## Top Queries (by clicks)
 
@@ -19,7 +19,6 @@
 | as an engineering manager i can't keep track of who is blocked on what from our daily standups. how do other managers handle this? | 0 | 1 | 0.0% | 8.0 |
 | best ai note taker for aec | 0 | 2 | 0.0% | 13.0 |
 | best ai note taker for repair logs | 0 | 5 | 0.0% | 16.0 |
-| build a notetaker | 0 | 1 | 0.0% | 87.0 |
 | engineering conference software | 0 | 1 | 0.0% | 15.0 |
 | engineering meeting | 0 | 3 | 0.0% | 22.3 |
 | engineering team meeting | 0 | 2 | 0.0% | 46.0 |
@@ -30,14 +29,13 @@
 | most trusted ai note-taking software by project leaders capturing decisions in real time based on user reviews | 0 | 1 | 0.0% | 8.0 |
 | tools that send daily engineering team summaries to tech leads without requiring meetings | 0 | 4 | 0.0% | 8.0 |
 | what is the best one-on-one meeting software for engineering managers with large teams? | 0 | 2 | 0.0% | 8.0 |
-| which meeting tools have the best accuracy for technical discussions | 0 | 21 | 0.0% | 1.0 |
-| which meeting transcription api alternatives are best for developers building ai note-taking features? | 0 | 1 | 0.0% | 8.0 |
+| which meeting tools have the best accuracy for technical discussions | 0 | 18 | 0.0% | 1.0 |
 
 ## Opportunities (high impressions, low CTR — improve these pages)
 
 | Query | Impressions | CTR | Position | Action |
 |-------|-------------|-----|----------|--------|
-| which meeting tools have the best accuracy for technical discussions | 21 | 0.0% | 1.0 | Improve meta description/title |
+| which meeting tools have the best accuracy for technical discussions | 18 | 0.0% | 1.0 | Improve meta description/title |
 | how do i stop losing the context from booth conversations by the time my team follows up? | 13 | 0.0% | 1.5 | Improve meta description/title |
 
 ## Top Pages (by clicks)
@@ -45,12 +43,12 @@
 | Page | Clicks | Impressions | CTR | Position |
 |------|--------|-------------|-----|----------|
 | /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 5 | 20.0% | 2.6 |
+| / | 0 | 1 | 0.0% | 6.0 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 18 | 0.0% | 17.2 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-21/ | 0 | 1 | 0.0% | 6.0 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 32 | 0.0% | 8.6 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 43 | 0.0% | 13.9 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 0 | 20 | 0.0% | 1.0 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 16 | 0.0% | 13.4 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 31 | 0.0% | 8.6 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 42 | 0.0% | 14.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 0 | 17 | 0.0% | 1.0 |
 | /blog/how-ai-is-changing-sprint-planning-4/ | 0 | 1 | 0.0% | 9.0 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 4 | 0.0% | 9.3 |
 | /blog/how-to-automate-standup-meeting-follow-ups-9/ | 0 | 1 | 0.0% | 11.0 |
@@ -69,11 +67,11 @@
 
 | Page | Impressions | Position |
 |------|-------------|----------|
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 43 | 13.9 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 32 | 8.6 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 20 | 1.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 42 | 14.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 31 | 8.6 |
 | /blog/meeting-notes-to-github-issues-automated-20/ | 20 | 6.3 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 18 | 17.2 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 17 | 1.0 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 16 | 13.4 |
 | /blog/how-to-stop-losing-context-after-meetings-9/ | 8 | 1.9 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 5 | 2.0 |
@@ -82,7 +80,7 @@
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 144 | 0.7% |
+| DESKTOP | 1 | 138 | 0.7% |
 | MOBILE | 0 | 24 | 0.0% |
 
 ## Top Countries

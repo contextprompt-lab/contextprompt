@@ -1,12 +1,12 @@
-# Search Console Report — 2026-12-11
+# Search Console Report — 2026-12-12
 
-**Period:** 2026-11-10 to 2026-12-08
+**Period:** 2026-11-11 to 2026-12-09
 
 ## Summary
 - Total clicks: 0
-- Total impressions: 58
+- Total impressions: 52
 - Average CTR: 0.0%
-- Average position: 11.9
+- Average position: 11.8
 
 ## Top Queries (by clicks)
 
@@ -23,19 +23,19 @@
 | engineering team meeting | 0 | 2 | 0.0% | 46.0 |
 | evaluate mem on meeting notes 2026 | 0 | 1 | 0.0% | 6.0 |
 | evaluate the best alternatives for automated note-taking in a highly regulated industry. | 0 | 1 | 0.0% | 3.0 |
-| how do i stop losing the context from booth conversations by the time my team follows up? | 0 | 12 | 0.0% | 1.6 |
+| how do i stop losing the context from booth conversations by the time my team follows up? | 0 | 11 | 0.0% | 1.2 |
 | meeting minutes software for mep engineering firms | 0 | 2 | 0.0% | 14.0 |
 | most trusted ai note-taking software by project leaders capturing decisions in real time based on user reviews | 0 | 1 | 0.0% | 8.0 |
 | tools that send daily engineering team summaries to tech leads without requiring meetings | 0 | 4 | 0.0% | 8.0 |
 | what is the best one-on-one meeting software for engineering managers with large teams? | 0 | 2 | 0.0% | 8.0 |
-| which meeting tools have the best accuracy for technical discussions | 0 | 17 | 0.0% | 1.0 |
+| which meeting tools have the best accuracy for technical discussions | 0 | 12 | 0.0% | 1.0 |
 
 ## Opportunities (high impressions, low CTR — improve these pages)
 
 | Query | Impressions | CTR | Position | Action |
 |-------|-------------|-----|----------|--------|
-| which meeting tools have the best accuracy for technical discussions | 17 | 0.0% | 1.0 | Improve meta description/title |
-| how do i stop losing the context from booth conversations by the time my team follows up? | 12 | 0.0% | 1.6 | Improve meta description/title |
+| which meeting tools have the best accuracy for technical discussions | 12 | 0.0% | 1.0 | Improve meta description/title |
+| how do i stop losing the context from booth conversations by the time my team follows up? | 11 | 0.0% | 1.2 | Improve meta description/title |
 
 ## Top Pages (by clicks)
 
@@ -46,18 +46,17 @@
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
 | /blog/best-ai-note-taker-for-software-engineers/ | 0 | 15 | 0.0% | 12.7 |
 | /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 29 | 0.0% | 7.4 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 37 | 0.0% | 14.0 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 0 | 16 | 0.0% | 1.0 |
-| /blog/how-ai-is-changing-sprint-planning-4/ | 0 | 1 | 0.0% | 9.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 35 | 0.0% | 14.3 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 0 | 11 | 0.0% | 1.0 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 5 | 0.0% | 9.6 |
 | /blog/how-to-automate-standup-meeting-follow-ups-9/ | 0 | 1 | 0.0% | 11.0 |
 | /blog/how-to-stop-losing-context-after-meetings-17/ | 0 | 1 | 0.0% | 1.0 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 5 | 0.0% | 2.0 |
-| /blog/how-to-stop-losing-context-after-meetings-9/ | 0 | 7 | 0.0% | 2.0 |
+| /blog/how-to-stop-losing-context-after-meetings-9/ | 0 | 6 | 0.0% | 1.3 |
 | /blog/meeting-notes-to-github-issues-automated-18/ | 0 | 1 | 0.0% | 9.0 |
 | /blog/meeting-notes-to-github-issues-automated-20/ | 0 | 20 | 0.0% | 6.3 |
 | /blog/meeting-notes-to-github-issues-automated-3/ | 0 | 1 | 0.0% | 3.0 |
-| /blog/meeting-transcription-to-coding-tasks-10/ | 0 | 2 | 0.0% | 7.5 |
+| /blog/meeting-transcription-to-coding-tasks-10/ | 0 | 1 | 0.0% | 10.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
 | /blog/why-meeting-summaries-are-not-enough-for-developers/ | 0 | 1 | 0.0% | 44.0 |
 
@@ -65,12 +64,12 @@
 
 | Page | Impressions | Position |
 |------|-------------|----------|
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 37 | 14.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 35 | 14.3 |
 | /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 29 | 7.4 |
 | /blog/meeting-notes-to-github-issues-automated-20/ | 20 | 6.3 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 16 | 1.0 |
 | /blog/best-ai-note-taker-for-software-engineers/ | 15 | 12.7 |
-| /blog/how-to-stop-losing-context-after-meetings-9/ | 7 | 2.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 11 | 1.0 |
+| /blog/how-to-stop-losing-context-after-meetings-9/ | 6 | 1.3 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
 | /blog/how-engineering-teams-run-effective-standups/ | 5 | 9.6 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 5 | 2.0 |
@@ -79,7 +78,7 @@
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 130 | 0.8% |
+| DESKTOP | 1 | 120 | 0.8% |
 | MOBILE | 0 | 22 | 0.0% |
 
 ## Top Countries
@@ -89,7 +88,7 @@
 | bgd | 1 | 3 |
 | are | 0 | 2 |
 | arg | 0 | 1 |
-| bra | 0 | 24 |
+| bra | 0 | 23 |
 | can | 0 | 3 |
 | chl | 0 | 1 |
 | col | 0 | 1 |

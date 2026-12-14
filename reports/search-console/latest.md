@@ -1,10 +1,10 @@
-# Search Console Report — 2026-12-13
+# Search Console Report — 2026-12-14
 
-**Period:** 2026-11-12 to 2026-12-10
+**Period:** 2026-11-13 to 2026-12-11
 
 ## Summary
 - Total clicks: 0
-- Total impressions: 44
+- Total impressions: 41
 - Average CTR: 0.0%
 - Average position: 12.3
 
@@ -26,54 +26,48 @@
 | meeting minutes software for mep engineering firms | 0 | 2 | 0.0% | 14.0 |
 | most trusted ai note-taking software by project leaders capturing decisions in real time based on user reviews | 0 | 1 | 0.0% | 8.0 |
 | tools that send daily engineering team summaries to tech leads without requiring meetings | 0 | 4 | 0.0% | 8.0 |
-| which meeting tools have the best accuracy for technical discussions | 0 | 10 | 0.0% | 1.0 |
-
-## Opportunities (high impressions, low CTR — improve these pages)
-
-| Query | Impressions | CTR | Position | Action |
-|-------|-------------|-----|----------|--------|
-| which meeting tools have the best accuracy for technical discussions | 10 | 0.0% | 1.0 | Improve meta description/title |
+| which meeting tools have the best accuracy for technical discussions | 0 | 7 | 0.0% | 1.0 |
 
 ## Top Pages (by clicks)
 
 | Page | Clicks | Impressions | CTR | Position |
 |------|--------|-------------|-----|----------|
 | /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 6 | 16.7% | 3.7 |
-| / | 0 | 1 | 0.0% | 6.0 |
+| / | 0 | 3 | 0.0% | 34.7 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 15 | 0.0% | 12.7 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 14 | 0.0% | 12.2 |
 | /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 27 | 0.0% | 7.3 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 29 | 0.0% | 15.6 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 0 | 9 | 0.0% | 1.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 26 | 0.0% | 16.5 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 0 | 6 | 0.0% | 1.0 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 6 | 0.0% | 9.8 |
-| /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 5 | 0.0% | 2.0 |
+| /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 4 | 0.0% | 1.0 |
 | /blog/how-to-stop-losing-context-after-meetings-9/ | 0 | 5 | 0.0% | 1.4 |
 | /blog/meeting-notes-to-github-issues-automated-18/ | 0 | 1 | 0.0% | 9.0 |
 | /blog/meeting-notes-to-github-issues-automated-20/ | 0 | 19 | 0.0% | 6.3 |
 | /blog/meeting-notes-to-github-issues-automated-3/ | 0 | 1 | 0.0% | 3.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
-| /blog/why-meeting-summaries-are-not-enough-for-developers/ | 0 | 1 | 0.0% | 44.0 |
+| /blog/why-meeting-summaries-are-not-enough-for-developers/ | 0 | 3 | 0.0% | 16.7 |
+| /use-cases/meeting-transcription-to-coding-tasks/ | 0 | 1 | 0.0% | 1.0 |
 
 ## Underperforming Pages (impressions but no clicks)
 
 | Page | Impressions | Position |
 |------|-------------|----------|
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 29 | 15.6 |
 | /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 27 | 7.3 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 26 | 16.5 |
 | /blog/meeting-notes-to-github-issues-automated-20/ | 19 | 6.3 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 15 | 12.7 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 9 | 1.0 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 14 | 12.2 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-29/ | 6 | 1.0 |
 | /blog/how-engineering-teams-run-effective-standups/ | 6 | 9.8 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
-| /blog/how-to-stop-losing-context-after-meetings-19/ | 5 | 2.0 |
 | /blog/how-to-stop-losing-context-after-meetings-9/ | 5 | 1.4 |
 
 ## Device Breakdown
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 107 | 0.9% |
-| MOBILE | 0 | 21 | 0.0% |
+| DESKTOP | 1 | 103 | 1.0% |
+| MOBILE | 0 | 22 | 0.0% |
 
 ## Top Countries
 
@@ -81,10 +75,10 @@
 |---------|--------|-------------|
 | bgd | 1 | 3 |
 | are | 0 | 2 |
-| arg | 0 | 1 |
-| bra | 0 | 21 |
+| arg | 0 | 2 |
+| aus | 0 | 2 |
+| bra | 0 | 20 |
 | can | 0 | 4 |
-| chl | 0 | 1 |
 | col | 0 | 1 |
 | deu | 0 | 1 |
 | dnk | 0 | 1 |

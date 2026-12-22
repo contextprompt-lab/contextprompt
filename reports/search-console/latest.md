@@ -1,12 +1,12 @@
-# Search Console Report — 2026-12-21
+# Search Console Report — 2026-12-22
 
-**Period:** 2026-11-20 to 2026-12-18
+**Period:** 2026-11-21 to 2026-12-19
 
 ## Summary
 - Total clicks: 0
-- Total impressions: 11
+- Total impressions: 10
 - Average CTR: 0.0%
-- Average position: 19.0
+- Average position: 20.3
 
 ## Top Queries (by clicks)
 
@@ -20,7 +20,6 @@
 | engineering meeting | 0 | 1 | 0.0% | 16.0 |
 | meeting minutes software for mep engineering firms | 0 | 1 | 0.0% | 15.0 |
 | most trusted ai note-taking software by project leaders capturing decisions in real time based on user reviews | 0 | 1 | 0.0% | 8.0 |
-| tools that send daily engineering team summaries to tech leads without requiring meetings | 0 | 1 | 0.0% | 9.0 |
 
 ## Top Pages (by clicks)
 
@@ -30,11 +29,10 @@
 | / | 0 | 7 | 0.0% | 44.3 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
 | /blog/best-ai-note-taker-for-software-engineers/ | 0 | 7 | 0.0% | 15.1 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 9 | 0.0% | 5.7 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 9 | 0.0% | 20.1 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 6 | 0.0% | 5.7 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 7 | 0.0% | 23.1 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 4 | 0.0% | 9.5 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 1 | 0.0% | 8.0 |
-| /blog/meeting-notes-to-github-issues-automated-20/ | 0 | 1 | 0.0% | 11.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
 | /blog/why-meeting-summaries-are-not-enough-for-developers/ | 0 | 3 | 0.0% | 16.7 |
 | /use-cases/meeting-transcription-to-coding-tasks/ | 0 | 1 | 0.0% | 1.0 |
@@ -43,17 +41,17 @@
 
 | Page | Impressions | Position |
 |------|-------------|----------|
-| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 9 | 5.7 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 9 | 20.1 |
 | / | 7 | 44.3 |
 | /blog/best-ai-note-taker-for-software-engineers/ | 7 | 15.1 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 7 | 23.1 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 6 | 5.7 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
 
 ## Device Breakdown
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 34 | 2.9% |
+| DESKTOP | 1 | 28 | 3.6% |
 | MOBILE | 0 | 19 | 0.0% |
 
 ## Top Countries
@@ -64,12 +62,12 @@
 | are | 0 | 1 |
 | arg | 0 | 1 |
 | aus | 0 | 2 |
-| bra | 0 | 8 |
+| bra | 0 | 7 |
 | can | 0 | 1 |
 | col | 0 | 1 |
 | deu | 0 | 1 |
 | esp | 0 | 2 |
-| gbr | 0 | 3 |
+| gbr | 0 | 2 |
 
 ## Agent Instructions
 

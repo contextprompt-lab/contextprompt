@@ -1,6 +1,6 @@
-# Search Console Report — 2026-12-22
+# Search Console Report — 2026-12-23
 
-**Period:** 2026-11-21 to 2026-12-19
+**Period:** 2026-11-22 to 2026-12-20
 
 ## Summary
 - Total clicks: 0
@@ -25,12 +25,12 @@
 
 | Page | Clicks | Impressions | CTR | Position |
 |------|--------|-------------|-----|----------|
-| /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 5 | 20.0% | 3.0 |
+| /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 6 | 16.7% | 3.5 |
 | / | 0 | 7 | 0.0% | 44.3 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 7 | 0.0% | 15.1 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 6 | 0.0% | 5.7 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 7 | 0.0% | 23.1 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 6 | 0.0% | 16.8 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 0 | 3 | 0.0% | 5.3 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 6 | 0.0% | 25.7 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 4 | 0.0% | 9.5 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 1 | 0.0% | 8.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
@@ -42,17 +42,16 @@
 | Page | Impressions | Position |
 |------|-------------|----------|
 | / | 7 | 44.3 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 7 | 15.1 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 7 | 23.1 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-24/ | 6 | 5.7 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 6 | 16.8 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 6 | 25.7 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
 
 ## Device Breakdown
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 28 | 3.6% |
-| MOBILE | 0 | 19 | 0.0% |
+| DESKTOP | 1 | 26 | 3.8% |
+| MOBILE | 0 | 17 | 0.0% |
 
 ## Top Countries
 
@@ -62,7 +61,7 @@
 | are | 0 | 1 |
 | arg | 0 | 1 |
 | aus | 0 | 2 |
-| bra | 0 | 7 |
+| bra | 0 | 5 |
 | can | 0 | 1 |
 | col | 0 | 1 |
 | deu | 0 | 1 |

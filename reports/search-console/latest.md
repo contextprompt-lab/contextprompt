@@ -1,24 +1,19 @@
-# Search Console Report — 2026-12-24
+# Search Console Report — 2026-12-25
 
-**Period:** 2026-11-23 to 2026-12-21
+**Period:** 2026-11-24 to 2026-12-22
 
 ## Summary
 - Total clicks: 0
-- Total impressions: 9
+- Total impressions: 4
 - Average CTR: 0.0%
-- Average position: 20.9
+- Average position: 36.7
 
 ## Top Queries (by clicks)
 
 | Query | Clicks | Impressions | CTR | Position |
 |-------|--------|-------------|-----|----------|
-| ai meeting assistant for engineering firms | 0 | 1 | 0.0% | 25.0 |
 | as an engineering manager i can't keep track of who is blocked on what from our daily standups. how do other managers handle this? | 0 | 1 | 0.0% | 8.0 |
-| best ai note taker for aec | 0 | 1 | 0.0% | 11.0 |
-| best ai note taker for repair logs | 0 | 1 | 0.0% | 14.0 |
 | context prompt | 0 | 3 | 0.0% | 65.3 |
-| meeting minutes software for mep engineering firms | 0 | 1 | 0.0% | 15.0 |
-| most trusted ai note-taking software by project leaders capturing decisions in real time based on user reviews | 0 | 1 | 0.0% | 8.0 |
 
 ## Top Pages (by clicks)
 
@@ -27,8 +22,8 @@
 | /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 6 | 16.7% | 3.5 |
 | / | 0 | 7 | 0.0% | 44.3 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 6 | 0.0% | 16.8 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 5 | 0.0% | 27.6 |
+| /blog/best-ai-note-taker-for-software-engineers/ | 0 | 2 | 0.0% | 30.0 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 3 | 0.0% | 32.7 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 4 | 0.0% | 9.5 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 1 | 0.0% | 8.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
@@ -40,16 +35,14 @@
 | Page | Impressions | Position |
 |------|-------------|----------|
 | / | 7 | 44.3 |
-| /blog/best-ai-note-taker-for-software-engineers/ | 6 | 16.8 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 5 | 27.6 |
 
 ## Device Breakdown
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 22 | 4.5% |
-| MOBILE | 0 | 17 | 0.0% |
+| DESKTOP | 1 | 18 | 5.6% |
+| MOBILE | 0 | 15 | 0.0% |
 
 ## Top Countries
 
@@ -59,12 +52,12 @@
 | are | 0 | 1 |
 | arg | 0 | 1 |
 | aus | 0 | 2 |
-| bra | 0 | 2 |
+| bra | 0 | 1 |
 | can | 0 | 1 |
 | col | 0 | 1 |
-| deu | 0 | 1 |
 | esp | 0 | 2 |
 | gbr | 0 | 2 |
+| hkg | 0 | 1 |
 
 ## Agent Instructions
 

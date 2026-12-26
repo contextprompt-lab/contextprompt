@@ -1,6 +1,6 @@
-# Search Console Report — 2026-12-25
+# Search Console Report — 2026-12-26
 
-**Period:** 2026-11-24 to 2026-12-22
+**Period:** 2026-11-25 to 2026-12-23
 
 ## Summary
 - Total clicks: 0
@@ -23,7 +23,7 @@
 | / | 0 | 7 | 0.0% | 44.3 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
 | /blog/best-ai-note-taker-for-software-engineers/ | 0 | 2 | 0.0% | 30.0 |
-| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 3 | 0.0% | 32.7 |
+| /blog/best-meeting-tools-for-engineering-teams-2026-26/ | 0 | 2 | 0.0% | 45.0 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 4 | 0.0% | 9.5 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 1 | 0.0% | 8.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
@@ -42,7 +42,7 @@
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
 | DESKTOP | 1 | 18 | 5.6% |
-| MOBILE | 0 | 15 | 0.0% |
+| MOBILE | 0 | 14 | 0.0% |
 
 ## Top Countries
 

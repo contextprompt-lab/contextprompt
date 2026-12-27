@@ -1,6 +1,6 @@
-# Search Console Report — 2026-12-26
+# Search Console Report — 2026-12-27
 
-**Period:** 2026-11-25 to 2026-12-23
+**Period:** 2026-11-26 to 2026-12-24
 
 ## Summary
 - Total clicks: 0

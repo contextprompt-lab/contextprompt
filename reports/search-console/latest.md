@@ -1,18 +1,17 @@
-# Search Console Report — 2026-12-30
+# Search Console Report — 2026-12-31
 
-**Period:** 2026-11-29 to 2026-12-27
+**Period:** 2026-11-30 to 2026-12-28
 
 ## Summary
 - Total clicks: 0
-- Total impressions: 4
+- Total impressions: 3
 - Average CTR: 0.0%
-- Average position: 36.7
+- Average position: 65.3
 
 ## Top Queries (by clicks)
 
 | Query | Clicks | Impressions | CTR | Position |
 |-------|--------|-------------|-----|----------|
-| as an engineering manager i can't keep track of who is blocked on what from our daily standups. how do other managers handle this? | 0 | 1 | 0.0% | 8.0 |
 | context prompt | 0 | 3 | 0.0% | 65.3 |
 
 ## Top Pages (by clicks)
@@ -21,8 +20,8 @@
 |------|--------|-------------|-----|----------|
 | /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 6 | 16.7% | 3.5 |
 | / | 0 | 7 | 0.0% | 44.3 |
-| /blog/ai-meeting-assistant-for-developers-12/ | 0 | 5 | 0.0% | 35.2 |
-| /blog/how-engineering-teams-run-effective-standups/ | 0 | 4 | 0.0% | 9.5 |
+| /blog/ai-meeting-assistant-for-developers-12/ | 0 | 4 | 0.0% | 41.5 |
+| /blog/how-engineering-teams-run-effective-standups/ | 0 | 3 | 0.0% | 10.0 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 1 | 0.0% | 8.0 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
 | /blog/why-meeting-summaries-are-not-enough-for-developers/ | 0 | 3 | 0.0% | 16.7 |
@@ -33,14 +32,13 @@
 | Page | Impressions | Position |
 |------|-------------|----------|
 | / | 7 | 44.3 |
-| /blog/ai-meeting-assistant-for-developers-12/ | 5 | 35.2 |
 
 ## Device Breakdown
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 17 | 5.9% |
-| MOBILE | 0 | 11 | 0.0% |
+| DESKTOP | 1 | 16 | 6.3% |
+| MOBILE | 0 | 10 | 0.0% |
 
 ## Top Countries
 

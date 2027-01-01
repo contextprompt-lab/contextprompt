@@ -1,6 +1,6 @@
-# Search Console Report — 2026-12-31
+# Search Console Report — 2027-01-01
 
-**Period:** 2026-11-30 to 2026-12-28
+**Period:** 2026-12-01 to 2026-12-29
 
 ## Summary
 - Total clicks: 0
@@ -18,11 +18,11 @@
 
 | Page | Clicks | Impressions | CTR | Position |
 |------|--------|-------------|-----|----------|
-| /blog/meeting-notes-to-github-issues-automated-9/ | 1 | 6 | 16.7% | 3.5 |
 | / | 0 | 7 | 0.0% | 44.3 |
 | /blog/ai-meeting-assistant-for-developers-12/ | 0 | 4 | 0.0% | 41.5 |
 | /blog/how-engineering-teams-run-effective-standups/ | 0 | 3 | 0.0% | 10.0 |
 | /blog/how-to-stop-losing-context-after-meetings-19/ | 0 | 1 | 0.0% | 8.0 |
+| /blog/meeting-notes-to-github-issues-automated-9/ | 0 | 4 | 0.0% | 4.5 |
 | /blog/sprint-planning-with-ai-tools-7/ | 0 | 1 | 0.0% | 67.0 |
 | /blog/why-meeting-summaries-are-not-enough-for-developers/ | 0 | 3 | 0.0% | 16.7 |
 | /use-cases/meeting-transcription-to-coding-tasks/ | 0 | 1 | 0.0% | 1.0 |
@@ -37,14 +37,13 @@
 
 | Device | Clicks | Impressions | CTR |
 |--------|--------|-------------|-----|
-| DESKTOP | 1 | 16 | 6.3% |
+| DESKTOP | 0 | 14 | 0.0% |
 | MOBILE | 0 | 10 | 0.0% |
 
 ## Top Countries
 
 | Country | Clicks | Impressions |
 |---------|--------|-------------|
-| bgd | 1 | 2 |
 | are | 0 | 1 |
 | arg | 0 | 1 |
 | aus | 0 | 2 |
@@ -54,6 +53,7 @@
 | esp | 0 | 2 |
 | gbr | 0 | 2 |
 | ind | 0 | 1 |
+| phl | 0 | 1 |
 
 ## Agent Instructions
 
